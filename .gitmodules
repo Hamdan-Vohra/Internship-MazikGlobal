@@ -1,0 +1,3 @@
+[submodule "password-api"]
+	path = password-api
+	url = https://github.com/Hamdan-Vohra/Mazik_Auth_API.git
